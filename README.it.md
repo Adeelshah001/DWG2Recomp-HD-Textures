@@ -16,9 +16,8 @@
 
 ## Contenuto
 
-- **File unico:** `DWG2-HD-2D-USA-EU.hdpack` (**~765 MiB / ~0,8 GB**).
-- **Piena risoluzione 4×:** interfaccia, font, HUD, menu, schermate dei titoli, ritratti di battaglia, minimappe e fogli di texture localizzati per l'Europa.
-- **Supersampling 2×:** cut-in dei piloti e illustrazioni fisse di personaggi e Mobile Suit.
+- **File unico:** `DWG2-HD-2D-USA-EU.hdpack` (**~1,28 GiB / ~1,38 GB**).
+- **Piena risoluzione 4× (Real-ESRGAN Anime 6B):** tutte le **3.131** texture — interfaccia, font nitidi con maschera alfa, riquadri HUD/dialogo puliti, menu, schermate dei titoli, ritratti di battaglia, minimappe, cut-in dei piloti, illustrazioni fisse di personaggi e Mobile Suit e fogli di texture localizzati per l'Europa.
 - **Streaming senza scatti:** texture BC7 pronte per la GPU con compressione Zstd e attivazione/disattivazione istantanea in gioco (senza riavvio).
 
 ## Installazione
