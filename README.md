@@ -17,7 +17,7 @@
 ## What's Included
 
 - **Single Pack File:** `DWG2-HD-2D-USA-EU.hdpack` (**~1.27 GiB / ~1.37 GB**, ~1.3 GB).
-- **Full 4× Resolution (Real-ESRGAN Anime 6B):** All **3,131** textures — UI, crisp alpha-mask fonts, **32 HUD, menu, and dialogue atlases edge-cleaned for zero gutter seams**, title screens, battle portraits, minimaps, pilot cut-ins, character / Mobile Suit stills, and EU localized texture sheets. Recommended when running above native 720p (**1080p / 1440p / 4K**).
+- **Full 4× Resolution (Real-ESRGAN Anime 6B):** All **3,131** textures — UI, crisp alpha-mask fonts, **32 HUD, menu, and dialogue atlases edge-cleaned for zero gutter seams**, title screens, battle portraits, minimaps, pilot cut-ins, character / Mobile Suit stills, and EU localized texture sheets. Recommended when running above native 720p (**1440p / 4K**).
 - **Zero-Stutter Streaming:** GPU-ready BC7 textures with Zstd compression and live On/Off switching (no restart required).
 
 ## Installation
