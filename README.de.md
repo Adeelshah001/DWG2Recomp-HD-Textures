@@ -17,7 +17,7 @@
 ## Inhalt
 
 - **Einzelne Paketdatei:** `DWG2-HD-2D-USA-EU.hdpack` (**~1,27 GiB / ~1,37 GB**, ~1,3 GB).
-- **Volle 4×-Auflösung (Real-ESRGAN Anime 6B):** Alle **3.131** Texturen — Benutzeroberfläche, scharfe Alpha-Masken-Schriften, **32 an den Rändern bereinigte HUD-, Menü- und Dialog-Atlanten ohne Kantenbluten**, Titelbildschirme, Kampfporträts, Minikarten, Piloten-Cut-ins, Charakter-/Mobile-Suit-Standbilder und lokalisierte EU-Texturbögen. Empfohlen oberhalb von nativen 720p (**1080p / 1440p / 4K**).
+- **Volle 4×-Auflösung (Real-ESRGAN Anime 6B):** Alle **3.131** Texturen — Benutzeroberfläche, scharfe Alpha-Masken-Schriften, **32 an den Rändern bereinigte HUD-, Menü- und Dialog-Atlanten ohne Kantenbluten**, Titelbildschirme, Kampfporträts, Minikarten, Piloten-Cut-ins, Charakter-/Mobile-Suit-Standbilder und lokalisierte EU-Texturbögen. Empfohlen oberhalb von nativen 720p (**1440p / 4K**).
 - **Ruckelfreies Streaming:** GPU-fertige BC7-Texturen mit Zstd-Komprimierung und direktem Ein-/Ausschalten im Spiel (ohne Neustart).
 
 ## Installation
